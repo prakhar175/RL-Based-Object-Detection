@@ -8,8 +8,6 @@
   <p align="center">
     <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white" alt="Python"></a>
     <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-2.11+-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch"></a>
-    <a href="https://github.com/prakhar175/RL-Based-Object-Detection/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License"></a>
-    <a href="https://github.com/prakhar175/RL-Based-Object-Detection"><img src="https://img.shields.io/github/stars/prakhar175/RL-Based-Object-Detection?style=social" alt="Stars"></a>
   </p>
 </p>
 
@@ -202,33 +200,3 @@ RL-Based-Object-Detection/
 | `--voc-class` | `None` (all) | Filter to a specific class (e.g., `cat`, `dog`) |
 
 ---
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to open issues or submit pull requests.
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-## 📚 References
-
-- [Mnih et al., "Human-level control through deep reinforcement learning", Nature 2015](https://www.nature.com/articles/nature14236) — Original DQN paper
-- [Caicedo & Lazebnik, "Active Object Localization with Deep Reinforcement Learning", ICCV 2015](https://arxiv.org/abs/1511.06015) — Active localization with RL
-- [Pascal VOC 2007 Dataset](http://host.robots.ox.ac.uk/pascal/VOC/voc2007/)
-
----
-
-<p align="center">
-  Made with ❤️ by <a href="https://github.com/prakhar175">prakhar175</a>
-</p>
